@@ -1,5 +1,7 @@
 # AutoRoll
 
+**[Download AutoRoll (ZIP)](https://github.com/aovr1234/auto-roll/releases/latest/download/AutoRoll-1.0.0.zip)** for RimWorld 1.7. Unzip it into the `Mods` folder; you also need Harmony (see Install).
+
 A RimWorld 1.7 mod that rerolls the selected starting colonist until it matches your filters.
 
 Tried in game: it works. Not every filter and preset option has been checked individually.
