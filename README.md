@@ -2,7 +2,7 @@
 
 A RimWorld 1.7 mod that rerolls the selected starting colonist until it matches your filters.
 
-**Status: early.** It builds and loads in the game, but rolling, filters and presets have not been tested yet.
+Tried in game: it works. Not every filter and preset option has been checked individually.
 
 ## What it does
 
